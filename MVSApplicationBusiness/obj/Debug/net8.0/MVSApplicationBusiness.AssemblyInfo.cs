@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVSApplicationBusiness")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e3f8824cf44d1f366927b332473463daee7d476f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVSApplicationBusiness")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVSApplicationBusiness")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
